@@ -1,0 +1,11 @@
+{
+  "version": "0.4.0",
+  "notes": "- **Rückfrage vor Dateiänderungen** (Einstellungen → Sicherheit): das Modell zeigt jede Änderung und wartet auf dein OK.\n- **Im Hintergrund weiterlaufen**: schliesst du das Fenster, bleibt die App auf Wunsch als Symbol im Infobereich. Sie kann auch mit Windows starten.\n- **Geplante Aufträge** gibt es jetzt auch einmalig oder in festen Abständen. Pro Auftrag wählst du, ob verpasste Läufe nachgeholt werden.\n- **Teilagenten** lassen sich einzeln stoppen; ein Klick auf die Zeile zeigt Schritte und Ergebnis.\n- **Die Suche** findet Chats in allen Projektordnern, auch in solchen, die nicht mehr in der Leiste stehen.\n- **Nutzung** (`/nutzung`): Aufträge, Tokens und Rechenzeit pro Tag und pro Chat.\n- **Clippy** bietet Knöpfe an, die einen Befehl ins Eingabefeld schreiben, und kommentiert fertige Aufträge.\n- **Updates**: nach einem Update siehst du, was neu ist (`/neuerungen`); Vorabversionen lassen sich einschalten. Der Installer hat ein eigenes Aussehen.\n- **Langer Verlauf**: einstellbar, ab welchem Füllstand zusammengefasst wird.",
+  "pub_date": "2026-11-26T13:49:29Z",
+  "platforms": {
+    "windows-x86_64": {
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTZkpkWGpGZGxabFFHN2hReTNMYnEzemJTUVlENlI3eEFuY1pJcStHYmZWUVFvUEJqMzZ5UklEaHpKcml2NmlqV2JqZ21yemhMRFJITFArdGZ2c1k3N3N3Y1RDVWZXUnc4PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk1NzAwODg3CWZpbGU6QVNLIDJfMC40LjBfeDY0LXNldHVwLmV4ZQl2ZXJzaW9uOjAuNC4wCkV0cFlReTJDZXZiZlU4RXNYQ3YyN3puYnhjNkxBYU5RMXMyVURub0xSQ0F2aXVxSEtSY3NhN0E2VmFHYzJIbXY5S21BdW91aVhscjNud2JTTnFNS0NnPT0K",
+      "url": "https://github.com/Lukas0923xcv/Ask-App-releases/releases/download/v0.4.0/ASK-2_0.4.0_x64-setup.exe"
+    }
+  }
+}
