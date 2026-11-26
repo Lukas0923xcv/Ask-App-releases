@@ -1,11 +1,11 @@
 {
-  "version": "0.5.0",
-  "notes": "- **Plugins**: Erweiterungen aus einem Ordner mit `plugin.json` und `main.js`, zum Beispiel eigene Befehle, Elemente im Chatbereich oder Fragen an das Modell mit eigenem Systemprompt. Verwalten unter Einstellungen → Plugins; der Aufbau steht in `docs/PLUGINS.md`.\n- **Eigene Anleitungen (Skills)**: Ordner mit einer Datei `SKILL.md`, die dem Modell beibringen, wie eine bestimmte Arbeit geht. Hinzufügen unter Einstellungen → Anleitungen (`/skills`); der Aufbau steht in `docs/SKILLS.md`.\n- **Plugins vom Modell schreiben lassen**: die neue Anleitung «plugin» bringt dem Modell bei, Plugins für ASK 2 zu schreiben und zu prüfen.\n- Behoben: Lief die App im Hintergrund weiter, liess sich das Fenster über das Symbol im Infobereich nicht wieder öffnen.\n- Behoben: Windows-Benachrichtigungen erschienen nicht, und Dateien liessen sich nicht aus der Dateiansicht hinausziehen.",
-  "pub_date": "2026-11-26T15:39:49Z",
+  "version": "0.5.1",
+  "notes": "- **Einführung für neue Benutzer**: Wer ASK 2 zum ersten Mal einrichtet, bekommt eine kurze Tour durch die Oberfläche. Später jederzeit mit `/tour` oder unter Einstellungen → «Einführung ansehen».\n- **`/update`**: sucht nach einer neuen Version und installiert sie gleich. Wie bisher geht es auch über Einstellungen → «Nach Updates suchen».\n- **Update-Bildschirm**: Beim Aktualisieren zeigt die App den Fortschritt und was neu ist; das Fenster des Installers ist klein und im Aussehen der App statt der üblichen Installer-Seite.",
+  "pub_date": "2026-11-26T17:24:13Z",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTZkpkWGpGZGxabFdoVVNuTzZkWkxESTVIS05Ic0tMQWVQNnRqQTRqYkNTdVl3SUFqZ0xtNnNmc2RCZ1VFOVNUQ280V0VoZDdNQzdpWHByMUxqWWNkTVI0T3RNLzhXcHdFPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk1NzA3NTEyCWZpbGU6QVNLIDJfMC41LjBfeDY0LXNldHVwLmV4ZQl2ZXJzaW9uOjAuNS4wCjBLSjdPN2F4SExqYW9uQzR0U3V5aUtMRjkyMVNuemVzcUljVVVFSElKa3JRYVpkcFZPVXNWSU1RdjhJVm5BOVdaUkliKzJ0c09LMUQrNFdQblNJc0RRPT0K",
-      "url": "https://github.com/Lukas0923xcv/Ask-App-releases/releases/download/v0.5.0/ASK-2_0.5.0_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTZkpkWGpGZGxabFN2V0JqQjVhcDRjbXU2TUNvSGxidEJHN3FsSHc1QWdDMWZQdzg0dnBiYjg0eGU3NnIzVlRjVzhSMURGYmlZUG81WWk4aWI1c3FSM09RNUtsdmVJMGcwPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk1NzEzNzM4CWZpbGU6QVNLIDJfMC41LjFfeDY0LXNldHVwLmV4ZQl2ZXJzaW9uOjAuNS4xCjcwQWQ3ZDFxZ081VHo2UUh2Vy9MdUY5UXJ6cEVqQkJnVmhrZmV1WElZblRhSjcwWjRka0RhWTZ1cmZWRTBTSGw4bkc4eEtjeG5UVHA2aEpDQi9WekJnPT0K",
+      "url": "https://github.com/Lukas0923xcv/Ask-App-releases/releases/download/v0.5.1/ASK-2_0.5.1_x64-setup.exe"
     }
   }
 }
