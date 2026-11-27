@@ -1,11 +1,11 @@
 {
-  "version": "0.5.1",
-  "notes": "- **Einführung für neue Benutzer**: Wer ASK 2 zum ersten Mal einrichtet, bekommt eine kurze Tour durch die Oberfläche. Später jederzeit mit `/tour` oder unter Einstellungen → «Einführung ansehen».\n- **`/update`**: sucht nach einer neuen Version und installiert sie gleich. Wie bisher geht es auch über Einstellungen → «Nach Updates suchen».\n- **Update-Bildschirm**: Beim Aktualisieren zeigt die App den Fortschritt und was neu ist; das Fenster des Installers ist klein und im Aussehen der App statt der üblichen Installer-Seite.",
-  "pub_date": "2026-11-26T17:24:13Z",
+  "version": "0.5.2",
+  "notes": "Diese Version behebt Sicherheitslücken. Bitte bald aktualisieren.\n\n- **Sicherheit**: Eine HTML-Datei aus dem Arbeitsordner, im Browser-Bereich geöffnet, konnte Befehle der App aufrufen (etwa Rückfragen abschalten). Befehle nimmt die App jetzt nur noch von ihrer eigenen Oberfläche an.\n- **Sicherheit**: Gefälschte Dateien unter `.ask` (Chat, Sicherung) konnten die App dazu bringen, ausserhalb des Arbeitsordners zu schreiben oder zu löschen, auch über «Rückgängig» und «Repository holen». Pfade und Kennungen werden jetzt geprüft.\n- **Rückfragen**: Eine neue Rückfrage nimmt beim Tippen den Fokus nicht mehr weg, und Ziffern wählen nur noch in der Karte. «Vor jeder Dateiänderung fragen» fragt auch, wenn eine Datei geleert würde. Mehr heikle Befehle werden erkannt.\n- **Update**: Suche und Laden lassen sich abbrechen und hängen nicht mehr endlos; während des Ladens startet kein Auftrag.\n- **Sicherung**: Abhängigkeiten in Unterordnern (`.venv`, `node_modules`) zählen nicht mehr zur Grenze von 5000 Dateien. Der Ordner `.ask` ist für Git unsichtbar.\n- Behoben: Nach mehreren grossen Ergebnissen (Teilagenten) liess sich ein langer Chat nicht mehr zusammenfassen. Befehle über anderthalb Minuten brachen den Auftrag ab. Eine kaputte Chat-Datei legte die App lahm.\n- Behoben: Geplante Aufträge liefen in der Nacht der Zeitumstellung doppelt oder gar nicht. Bleibt ASK mitten in einer Antwort stehen, wartet der Chat nicht mehr endlos. Fehlermeldungen von ASK sind verständlich.",
+  "pub_date": "2026-11-27T10:23:48Z",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTZkpkWGpGZGxabFN2V0JqQjVhcDRjbXU2TUNvSGxidEJHN3FsSHc1QWdDMWZQdzg0dnBiYjg0eGU3NnIzVlRjVzhSMURGYmlZUG81WWk4aWI1c3FSM09RNUtsdmVJMGcwPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk1NzEzNzM4CWZpbGU6QVNLIDJfMC41LjFfeDY0LXNldHVwLmV4ZQl2ZXJzaW9uOjAuNS4xCjcwQWQ3ZDFxZ081VHo2UUh2Vy9MdUY5UXJ6cEVqQkJnVmhrZmV1WElZblRhSjcwWjRka0RhWTZ1cmZWRTBTSGw4bkc4eEtjeG5UVHA2aEpDQi9WekJnPT0K",
-      "url": "https://github.com/Lukas0923xcv/Ask-App-releases/releases/download/v0.5.1/ASK-2_0.5.1_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTZkpkWGpGZGxabGY1TXZVbW5qNnQwcTRGN3hmWFlhMVR2WGhjUjNEcXVNeUw0UW9Cb25yaEV2ZkQvK2RLVy9MTjV0V1QxVjlGNzhibnowYWlGbnpUOVV3dTFNTXJtNEE4PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk1Nzc0ODg2CWZpbGU6QVNLIDJfMC41LjJfeDY0LXNldHVwLmV4ZQl2ZXJzaW9uOjAuNS4yCktoKzRVWTVVbndXSC96ekFWMWpnRzJuTEE0REhTMUFuVUp4RmpkUFUraW9qWVR1UnVRN2tVNnV6UXdldXBmcEhoUGYyYXl6M3FrYWVKM2U2VGJWaEFBPT0K",
+      "url": "https://github.com/Lukas0923xcv/Ask-App-releases/releases/download/v0.5.2/ASK-2_0.5.2_x64-setup.exe"
     }
   }
 }
