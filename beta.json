@@ -1,11 +1,11 @@
 {
-  "version": "0.6.0",
-  "notes": "- **Einstellungen neu aufgebaut**: sechs Reiter (Allgemein, Modell und Aufträge, Sicherheit, Anweisungen, Erweiterungen, Updates) statt einer langen Liste. Jede Option hat einen Titel und einen Satz dazu, was sie tut.\n- **Neue Optionen**: Breite des Chats (normal oder breit), Senden mit Enter oder Ctrl+Enter, Schritte des Modells von Anfang an ausführlich zeigen, selbst nach Updates suchen (abschaltbar), Sicherungen 7, 14 oder 30 Tage aufbewahren.\n- `/skills` und `/plugins` öffnen den Reiter «Erweiterungen», der Hinweis auf ein Update den Reiter «Updates».",
-  "pub_date": "2026-11-27T11:05:00Z",
+  "version": "0.6.1",
+  "notes": "- **Dateien verwalten**: Rechtsklick auf eine Datei oder einen Ordner in der Dateiansicht: umbenennen, löschen, im Explorer zeigen. Neuer Knopf «+ Ordner» legt im offenen Ordner einen Ordner an. Löschen ist endgültig (nicht in den Papierkorb), darum fragt die App jedes Mal nach.",
+  "pub_date": "2026-11-27T11:50:52Z",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTZkpkWGpGZGxabFJ5eEk0Vko2RnJlazJLUTdHQjJYazZ4ajdRZE5wVDNuZXNnd2pMNVJnTzlycVpzem5XYS83WUczNTdTak9FekhqT1F1a0tGUXRlekJwaWNlczdKR0E4PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk1Nzc3MzY5CWZpbGU6QVNLIDJfMC42LjBfeDY0LXNldHVwLmV4ZQl2ZXJzaW9uOjAuNi4wCkRVSzBON2FrendId1pyR1FjQkI4Qkk0ZS9RT3B2MEZLM3hTbkRXSE43anRqNHNFUUlKajNFRkpFTnR1aEIrN0JOZVJMWjRLd0VtZk5ObExLc0lSR0FBPT0K",
-      "url": "https://github.com/Lukas0923xcv/Ask-App-releases/releases/download/v0.6.0/ASK-2_0.6.0_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTZkpkWGpGZGxabGVsLzVqMlZEMk9EaW5MdXBGOU0ydmJIWVhyNzk2MlEydDNCcFdqYkpQeDByckZMUFFmR0lsbk1wMFpNYTM0RFlNZjZxRHgwaTd1QzNsQlUrd0FwbndZPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk1NzgwMTUxCWZpbGU6QVNLIDJfMC42LjFfeDY0LXNldHVwLmV4ZQl2ZXJzaW9uOjAuNi4xCldQREdRaUhYcW5JdWpNL2JDRzFrNzYyQ2hHaWMyYWp1d1NCdi9xTDl2VkY5WWRpZ0dtenVVeHMxc05tWFVIWkt1VVdZNzBUTjVFbGFHT2ZvdmhQSUR3PT0K",
+      "url": "https://github.com/Lukas0923xcv/Ask-App-releases/releases/download/v0.6.1/ASK-2_0.6.1_x64-setup.exe"
     }
   }
 }
