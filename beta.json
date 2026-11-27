@@ -1,11 +1,11 @@
 {
-  "version": "0.6.1",
-  "notes": "- **Dateien verwalten**: Rechtsklick auf eine Datei oder einen Ordner in der Dateiansicht: umbenennen, löschen, im Explorer zeigen. Neuer Knopf «+ Ordner» legt im offenen Ordner einen Ordner an. Löschen ist endgültig (nicht in den Papierkorb), darum fragt die App jedes Mal nach.",
-  "pub_date": "2026-11-27T11:50:52Z",
+  "version": "0.7.0",
+  "notes": "- **Lernkarten**: `/karten <Thema>` oder `/karten` (aus dem offenen Chat) schreibt 8 bis 12 Karten zum Abfragen direkt im Chat. Was du nicht gewusst hast, kommt am Schluss noch einmal.\n- **Modelle vergleichen**: `/vergleich <Frage>` stellt dieselbe Frage dem gewählten und einem zweiten Modell und zeigt beide Antworten nebeneinander (ohne Werkzeuge und Dateien, nicht im Verlauf).\n- **Gemerkte Antworten**: «☆ Merken» unter einer Antwort; die Liste findest du im Benutzermenü oder mit `/favoriten`.\n- **Papierkorb für Chats**: Gelöschte Chats bleiben 30 Tage wiederherstellbar (im Benutzermenü).\n- **Chat als Word-Datei** speichern: Rechtsklick auf den Chat oder `/export word`.\n- **Benutzermenü** unten links in der Chatleiste: Einstellungen (neu auch mit Ctrl+,), Nutzung, gemerkte Antworten, Papierkorb, geplante Aufträge, Updates, Abmelden.\n- **Eine Leiste statt zwei**: Die Titelleiste von Windows fällt weg; Minimieren, Maximieren und Schliessen stehen rechts in der Leiste der App. Zum Verschieben an einer freien Stelle der Leiste ziehen, Doppelklick maximiert.\n- **Farbakzent** wählbar (Violett, Blau, Grün, Orange, Rosa): Einstellungen → Allgemein.\n- **Hinweis bei langen Aufträgen**: Nach 40 Schritten meldet die App, dass der Auftrag ungewöhnlich lang läuft.\n- Im Hintergrund: Die Klicktests der Oberfläche laufen jetzt bei jedem Build mit.",
+  "pub_date": "2026-11-27T14:22:36Z",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTZkpkWGpGZGxabGVsLzVqMlZEMk9EaW5MdXBGOU0ydmJIWVhyNzk2MlEydDNCcFdqYkpQeDByckZMUFFmR0lsbk1wMFpNYTM0RFlNZjZxRHgwaTd1QzNsQlUrd0FwbndZPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk1NzgwMTUxCWZpbGU6QVNLIDJfMC42LjFfeDY0LXNldHVwLmV4ZQl2ZXJzaW9uOjAuNi4xCldQREdRaUhYcW5JdWpNL2JDRzFrNzYyQ2hHaWMyYWp1d1NCdi9xTDl2VkY5WWRpZ0dtenVVeHMxc05tWFVIWkt1VVdZNzBUTjVFbGFHT2ZvdmhQSUR3PT0K",
-      "url": "https://github.com/Lukas0923xcv/Ask-App-releases/releases/download/v0.6.1/ASK-2_0.6.1_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTZkpkWGpGZGxabGJsb2pvdWMxcFpVN3pYQ0RsdmYza25FTTdEM1JmUlJQRjV2QzltUmt3d0NtR1k5L2NiS1kyd2ZNVjAyUlVMT1pKVDRlOUtPUzgyR0dYOGtpK2JkRVFnPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk1Nzg5MjIxCWZpbGU6QVNLIDJfMC43LjBfeDY0LXNldHVwLmV4ZQl2ZXJzaW9uOjAuNy4wCnlGK1laU2JOMVFQVjRFRENxY0F6VFNNT0kvMHZKcCthSU81Mnc3WURqNmNSTTlWMWZDVGNCeEVmVUUrUExsMWRPcWlQakRrSmlveEI2UnovZ1Q5NkNRPT0K",
+      "url": "https://github.com/Lukas0923xcv/Ask-App-releases/releases/download/v0.7.0/ASK-2_0.7.0_x64-setup.exe"
     }
   }
 }
