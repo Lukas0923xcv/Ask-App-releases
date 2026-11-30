@@ -1,11 +1,11 @@
 {
-  "version": "0.9.0",
-  "notes": "- **Dokumente neben dem Chat**: Längere Texte (Berichte, Zusammenfassungen, Entwürfe, Lernzettel) schreibt das Modell als Dokument, das rechts im Reiter «Dokument» offen bleibt, statt sie in den Chat zu schreiben. Die Dokumente liegen als `.md` im Projektordner (unter `Dokumente/`), in Chats ohne Projekt in den Daten der App.\n- **Selbst bearbeiten**: «Bearbeiten» mit Werkzeugleiste (Überschriften, fett, kursiv, Listen, Zitat; Ctrl+B, Ctrl+I); gespeichert wird laufend.\n- **Kommentare ans Modell**: Eine Stelle markieren, «Kommentieren», schreiben, was anders sein soll; das Modell ändert genau diese Stelle.\n- **Export** als Word, PDF oder Markdown.\n- `/dokument <Thema>` lässt ein Dokument schreiben; `/dokument` allein zeigt die Dokumente des Ordners. Eine `.md`-Datei lässt sich per Rechtsklick in der Dateiansicht als Dokument öffnen.",
-  "pub_date": "2026-11-30T07:06:05Z",
+  "version": "0.10.0",
+  "notes": "- **Direkt im Dokument schreiben**: Kein «Bearbeiten» mehr: Du klickst ins Dokument und schreibst. Die Werkzeugleiste ist immer da; gespeichert wird laufend als Markdown. Wer lieber den Text sieht, schaltet mit «Markdown» um.\n- **Aufgaben zum Abhaken**, Tabellen, Trennlinien, Zitate und Code über die Werkzeugleiste. Ein Häkchen wird sofort gespeichert; das Modell schreibt Aufgaben auch selbst («- [ ] …»).\n- **@ask im Dokument**: Schreib eine Zeile mit `@ask …` (etwa «@ask prüf meine Änderungen» oder «@ask mach daraus eine Tabelle») und drück Enter. ASK bekommt die Anweisung, den Abschnitt und deine eigenen Änderungen seit seiner letzten Fassung und erledigt es direkt im Dokument; die Zeile verschwindet wieder. Eine markierte Stelle schickst du mit dem Knopf «@ask» genauso.",
+  "pub_date": "2026-11-30T08:09:37Z",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTZkpkWGpGZGxabGY1UEo1dzlGdDR4ditoaUs1eWlMaDFRTWdYazVSTmFMbVlWUE1MVjFaOVFPOURoclJFTmJGcFpnaWdxV2dWRHpESVE3THJYY2ZTNC9XMVMydHBEQVFJPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2MDIyMjM2CWZpbGU6QVNLIDJfMC45LjBfeDY0LXNldHVwLmV4ZQl2ZXJzaW9uOjAuOS4wCkRLL096cHNUU1RZRlFCM01FbURiU1JXcy9ZcEluNkc0aDZmTmc5YlkwaTZNYTVFSnpCQmovM3gwc3A3dlpiNUhPUFJYSnN1dXc0bldGYjR0QWg2QUJnPT0K",
-      "url": "https://github.com/Lukas0923xcv/Ask-App-releases/releases/download/v0.9.0/ASK-2_0.9.0_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTZkpkWGpGZGxabFhsd3RxVG94a0JFcUhlaW1WdUpTZm9WTXhTbzMvQXRqN1FhK3dEanU2eXR6NWtvbHpZcVQwb0EzMGNOWlR0OVhsWXRiUlBEZWhOdDhMb2lIbHV0eEFjPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2MDI2MDU3CWZpbGU6QVNLIDJfMC4xMC4wX3g2NC1zZXR1cC5leGUJdmVyc2lvbjowLjEwLjAKbk1BN3dtNTJTZnhTRElReXBEU0pPSWVBamRjSTYxbHdCZlR0RkVaUGVhTXBSSUpJekJMandNUmNpSjgzKzFmMnVaN2lrelM4NFYvRjAvZE9kS2w5REE9PQo=",
+      "url": "https://github.com/Lukas0923xcv/Ask-App-releases/releases/download/v0.10.0/ASK-2_0.10.0_x64-setup.exe"
     }
   }
 }
